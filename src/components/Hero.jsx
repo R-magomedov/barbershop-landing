@@ -1,6 +1,8 @@
+import { DIKIDI_BOOKING_URL } from '../dikidiBooking';
+
 const Hero = () => {
   return (
-    <section className="hero">
+    <section id="booking" className="hero">
       <div className="hero__container">
         <h1 className="hero__title">
           СТРИЖКА ДЛЯ<br />
@@ -9,8 +11,8 @@ const Hero = () => {
         <p className="hero__subtitle">
           Классические мужские стрижки, моделирование бороды
         </p>
-        <a href="#booking" className="btn btn--primary">
-          Записаться
+        <a href={DIKIDI_BOOKING_URL} className="btn btn--primary hero__booking">
+          Выбрать услугу и время <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>

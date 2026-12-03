@@ -1,6 +1,5 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
-import DikidiBooking from './components/DikidiBooking';
 import PriceList from './components/PriceList';
 import Contacts from './components/Contacts';
 import Address from './components/Address';
@@ -15,7 +14,6 @@ function App() {
       {/* Основной контент с отступом для фиксированного header */}
       <main style={{ paddingTop: '70px' }}>
         <Hero />
-        <DikidiBooking />
         <PriceList />
         <Contacts />
         <Address />
