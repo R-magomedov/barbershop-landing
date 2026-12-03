@@ -363,6 +363,13 @@ a {
   gap: 20px;
 }
 
+.booking__widget {
+  display: grid;
+  gap: 20px;
+  max-width: 500px;
+  text-align: center;
+}
+
 .booking__field {
   display: flex;
   flex-direction: column;
