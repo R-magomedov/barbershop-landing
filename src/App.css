@@ -997,7 +997,7 @@ a {
 
   /* Hero */
   .hero {
-    padding-block: clamp(40px, 9svh, 76px);
+    padding-block: clamp(40px, 25svh, 200px);
   }
 
   .hero__title {

@@ -12,7 +12,7 @@ const Hero = () => {
           Классические мужские стрижки, моделирование бороды
         </p>
         <a href={DIKIDI_BOOKING_URL} className="btn btn--primary hero__booking">
-          Выбрать услугу и время <span aria-hidden="true">↗</span>
+          Выбрать услугу и время
         </a>
       </div>
     </section>
