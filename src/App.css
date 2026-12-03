@@ -286,7 +286,9 @@ a {
    ============================================ */
 
 .hero {
-  padding-block: clamp(72px, 13svh, 144px);
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
   background: linear-gradient(135deg, #111 0%, #1a1a1a 50%, #222 100%);
   position: relative;
   overflow: hidden;
@@ -325,13 +327,8 @@ a {
 .hero__subtitle {
   font-size: 1.1rem;
   color: var(--color-text-muted);
-  margin-bottom: 32px;
+  margin-bottom: 40px;
   max-width: 500px;
-}
-
-.hero__booking:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 4px;
 }
 
 /* ============================================
@@ -997,7 +994,7 @@ a {
 
   /* Hero */
   .hero {
-    padding-block: clamp(40px, 9svh, 76px);
+    min-height: 70vh;
   }
 
   .hero__title {
@@ -1006,11 +1003,6 @@ a {
 
   .hero__subtitle {
     font-size: 1rem;
-    margin-bottom: 26px;
-  }
-
-  .hero__booking {
-    padding-inline: 20px;
   }
 
   /* Форма */
